@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Site Ingrid Nascimento
 
 Site institucional estático e responsivo, feito com HTML, CSS e JavaScript puro.
@@ -18,3 +19,6 @@ Abra o arquivo `index.html` no navegador. Para desenvolvimento, você também po
 - O site não possui backend nem banco de dados.
 - A fonte é carregada do Google Fonts; sem internet, o navegador usa fontes alternativas.
 - Antes de publicar, revise as informações profissionais e a conformidade do conteúdo com as regras aplicáveis à atividade contábil.
+=======
+# site-contabilidade
+>>>>>>> b85d01d5f770df3055d42ec62b72a023851a4416
