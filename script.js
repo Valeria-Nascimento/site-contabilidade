@@ -1,6 +1,12 @@
 // Personalize estes dados antes de publicar o site.
 const WHATSAPP_NUMBER = "5532988627699"; // Ingrid Nascimento: 55 + DDD + telefone
 
+// Links antigos compartilhados com #diferenciais devem abrir na apresentação do site.
+if (window.location.hash === "#diferenciais") {
+  window.history.replaceState(null, "", `${window.location.pathname}${window.location.search}`);
+  window.scrollTo(0, 0);
+}
+
 const menuButton = document.querySelector(".menu-toggle");
 const nav = document.querySelector(".nav");
 
