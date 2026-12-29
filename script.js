@@ -56,25 +56,18 @@ document.getElementById("contactForm").addEventListener("submit", (event) => {
   const message = document.getElementById("message").value.trim();
   const feedback = document.getElementById("formFeedback");
 
-  if (!name || !email || !service) {
-    feedback.textContent = "Por favor, preencha os campos obrigatórios.";
-    return;
-  }
-
   if (WHATSAPP_NUMBER === "5500000000000") {
     feedback.textContent = "Antes de publicar, configure o número de WhatsApp no arquivo script.js.";
     return;
   }
 
-  const text = [
-    "Olá! Gostaria de solicitar um contato.",
-    "",
-    `Nome: ${name}`,
-    `E-mail: ${email}`,
-    `Serviço de interesse: ${service}`,
-    `Mensagem: ${message || "Não informada"}`
-  ].join("\n");
-
+  const details = [
+    name && `Nome: ${name}`,
+    email && `E-mail: ${email}`,
+    service && `Servico: ${service}`,
+    message && `Mensagem: ${message}`
+  ].filter(Boolean);
+  const text = ["Ola! Gostaria de solicitar um contato.", ...details].join(String.fromCharCode(10));
   const whatsappUrl = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
   window.open(whatsappUrl, "_blank", "noopener,noreferrer");
 });

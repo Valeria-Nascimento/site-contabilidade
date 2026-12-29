@@ -63,7 +63,6 @@ h1 em,h2 em{font-family:Georgia,serif;font-weight:400;color:var(--gold-light)}
 .section{padding:112px 0}
 .about-grid{display:grid;grid-template-columns:220px 1fr;gap:55px}
 .section-kicker{color:#9c7b45;font-size:8px;white-space:nowrap}
-.section-kicker>span:first-child{font:italic 15px Georgia,serif}
 .kicker-line{height:1px;width:32px;background:var(--gold)}
 .about h2,.section h2,.contact h2{font-size:clamp(34px,4vw,48px);line-height:1.2;letter-spacing:-1.8px;font-weight:600}
 .about h2 em,.section h2 em{color:#a98750}
@@ -77,7 +76,6 @@ h1 em,h2 em{font-family:Georgia,serif;font-weight:400;color:var(--gold-light)}
 .service-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #dcd8ce;border-left:1px solid #dcd8ce}
 .service-card{min-height:255px;padding:28px 29px 25px;border-right:1px solid #dcd8ce;border-bottom:1px solid #dcd8ce;position:relative;transition:.25s;background:transparent}
 .service-card:hover{background:#fbfaf7;transform:translateY(-3px);box-shadow:0 12px 25px #1b30200b}
-.service-number{position:absolute;right:27px;top:25px;color:#a4a69b;font:italic 13px Georgia}
 .service-icon{font-size:26px;color:#a98750;margin-bottom:24px}
 .service-card h3{font-size:16px;margin-bottom:10px;color:#263732}
 .service-card p{font-size:11px;color:#737b73;line-height:1.8;max-width:280px}
@@ -90,9 +88,8 @@ h1 em,h2 em{font-family:Georgia,serif;font-weight:400;color:var(--gold-light)}
 .principles h2{margin:27px 0 22px;max-width:440px}
 .principles-intro{font-size:13px;color:#b6c2b9;max-width:370px;line-height:1.9;margin-bottom:30px}
 .button-outline{border:1px solid #9b9f8f;color:#f2f0e7;background:transparent}.button-outline:hover{border-color:var(--gold);background:#ffffff0b}
-.principle-list>div{display:grid;grid-template-columns:45px 1fr;gap:17px;padding:19px 0;border-bottom:1px solid #ffffff24}
+.principle-list>div{display:grid;grid-template-columns:1fr;gap:0;padding:19px 0;border-bottom:1px solid #ffffff24}
 .principle-list>div:first-child{border-top:1px solid #ffffff24}
-.principle-list>div>span{font:italic 14px Georgia;color:var(--gold-light)}
 .principle-list h3{font-size:14px;margin-bottom:4px;font-weight:600}
 .principle-list p{font-size:11px;color:#aebbb3;line-height:1.8}
 .process{background:var(--paper)}
@@ -101,7 +98,6 @@ h1 em,h2 em{font-family:Georgia,serif;font-weight:400;color:var(--gold-light)}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
 .steps>div{padding:25px 25px 0 0;position:relative}
 .steps>div:before{content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;border-radius:50%;background:var(--gold)}
-.steps span{font:italic 14px Georgia;color:#a98750}
 .steps h3{font-size:14px;margin:17px 0 8px}.steps p{font-size:11px;color:#747d75;line-height:1.8;max-width:210px}
 .contact{background:#1b3835;color:#f6f3ea;padding:100px 0}
 .contact-grid{display:grid;grid-template-columns:1fr .85fr;gap:100px;align-items:start}
@@ -161,10 +157,10 @@ h1 em,h2 em{font-family:Georgia,serif;font-weight:400;color:var(--gold-light)}
 .about-kicker{grid-column:1/-1}
 .about-main .button{margin-top:4px}
 .about-media{position:relative;margin:0;padding:0 0 22px 22px}
-.about-media:before{content:"";position:absolute;left:0;bottom:0;width:78%;height:78%;border:1px solid var(--gold);z-index:0}
+.about-media:before{content:"";position:absolute;left:0;bottom:0;width:62%;height:62%;border:1px solid var(--gold);z-index:0}
 .about-media picture,.about-media img{display:block;width:100%;position:relative;z-index:1}
-.about-media img{height:auto;aspect-ratio:1/1;object-fit:cover;box-shadow:0 22px 45px rgba(20,43,43,.16)}
-.about-media figcaption{position:absolute;z-index:2;left:0;bottom:0;background:var(--forest);color:#fff;padding:14px 20px;max-width:78%}
+.about-media img{height:auto;aspect-ratio:3/4;object-fit:cover;box-shadow:0 22px 45px rgba(20,43,43,.16)}
+.about-media figcaption{position:absolute;z-index:2;left:0;bottom:0;background:var(--forest);color:#fff;padding:12px 16px;max-width:64%}
 .about-media figcaption strong{display:block;font:700 12px "Manrope",sans-serif;letter-spacing:1.5px;text-transform:uppercase}
 .about-media figcaption span{display:block;font-size:10px;color:var(--gold-light);letter-spacing:.6px;margin-top:3px}
 
@@ -184,4 +180,34 @@ h1 em,h2 em{font-family:Georgia,serif;font-weight:400;color:var(--gold-light)}
  .about-grid{grid-template-columns:1fr}
  .about-media{order:3;max-width:480px;margin:10px auto 0;width:100%}
  .about-media figcaption{max-width:88%}
+}
+
+/* Leitura e destaque dos controles em telas pequenas */
+.button{font-size:14px;min-height:50px;padding:15px 22px;border-radius:3px;box-shadow:0 5px 14px rgba(20,43,43,.16)}
+.text-link{font-size:14px}
+.nav{font-size:14px}
+.nav-cta{font-size:14px}
+.hero-lead,.about-columns p,.heading-row>p,.process-heading>p,.principles-intro,.contact-grid>div>p{font-size:15px;line-height:1.8}
+.service-card p,.principle-list p,.steps p{font-size:14px;line-height:1.75}
+.service-card h3,.principle-list h3,.steps h3{font-size:17px}
+.contact-detail a,.contact-detail p{font-size:14px}
+.contact-form>p{font-size:14px;line-height:1.6}
+.contact-form label{font-size:13px}
+.contact-form input,.contact-form select,.contact-form textarea{font-size:14px;padding:13px}
+.privacy-note{font-size:11px;line-height:1.5}
+.footer-bottom{font-size:11px}
+.back-top{font-size:10px}
+@media(max-width:680px){
+ .nav{font-size:16px}
+ .nav-cta{font-size:16px;padding:15px 18px}
+ .button{width:100%;min-height:56px;font-size:16px;padding:16px 20px;box-shadow:0 7px 18px rgba(0,0,0,.2)}
+ .text-link{font-size:15px;line-height:1.6}
+ .hero-lead,.about-columns p,.heading-row>p,.process-heading>p,.principles-intro,.contact-grid>div>p{font-size:16px;line-height:1.75}
+ .service-card p,.principle-list p,.steps p{font-size:14px;line-height:1.7}
+ .service-card h3,.principle-list h3,.steps h3{font-size:17px}
+ .contact-detail a,.contact-detail p{font-size:14px}
+ .contact-form>p{font-size:14px;line-height:1.6}
+ .contact-form label{font-size:14px}
+ .contact-form input,.contact-form select,.contact-form textarea{font-size:16px;padding:14px}
+ .privacy-note{font-size:11px;line-height:1.5}
 }
